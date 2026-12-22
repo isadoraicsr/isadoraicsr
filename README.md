@@ -21,7 +21,7 @@ Power BI · DAX · SQL · MySQL · Google Sheets · Git/GitHub · Claude + MCP
 - BSc in Civil Engineering (2018)
 
 ## Portfolio
-Sample projects coming soon, all built with fictional data.
+- [Power BI Document Control](https://github.com/isadoraicsr/power-bi-document-control): semantic model and dashboard for engineering documents, with DAX, SQL and row-level security. Built with fictional data.
 
 ## Contact
 Open to remote opportunities: [LinkedIn](https://www.linkedin.com/in/isadoracsr)
